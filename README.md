@@ -1,4 +1,4 @@
-Responsive Student Registration System using HTML, CSS and JavaScript
+# Student Registration System
 
 A responsive front-end mini-project built with HTML5, CSS3 and vanilla JavaScript.
 
