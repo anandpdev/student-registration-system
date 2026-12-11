@@ -1,1 +1,219 @@
-*{box-sizing:border-box}body{margin:0;background:#eef3f9;color:#172b45;font:15px/1.5 system-ui,sans-serif}main{max-width:850px;margin:36px auto;padding:0 18px}header{background:#173b68;color:white;padding:30px;border-radius:16px 16px 0 0}header span{font-size:11px;letter-spacing:2px;color:#c6defa}h1{font-size:32px;margin:8px 0}header p{margin:0;color:#dce8f7}form,.records{background:white;padding:28px;box-shadow:0 8px 28px #173b6810}form{border-radius:0 0 16px 16px}h2{font-size:18px;margin:0 0 16px}form h2:not(:first-child){margin-top:26px;border-top:1px solid #e1e8f0;padding-top:22px}.grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}label{display:flex;flex-direction:column;gap:7px;font-weight:600}input,select{width:100%;padding:11px;border:1px solid #bdcadb;border-radius:7px;background:white;color:#172b45;font:inherit;min-width:0}input:focus,select:focus,button:focus-visible{outline:3px solid #90baff;outline-offset:2px}.consent{flex-direction:row;align-items:center;margin-top:24px;font-weight:400}.consent input{width:auto}.note,footer{font-size:13px;color:#53657c}.actions{display:flex;gap:12px;flex-wrap:wrap}button{background:#2059a4;color:white;border:0;border-radius:7px;padding:12px 20px;font:inherit;font-weight:600;cursor:pointer}button:hover{filter:brightness(.94)}.secondary{background:#e9eff7;color:#173b68}#message{margin-bottom:0;font-weight:600}.success{color:#166534}.error{color:#b91c1c}.records{margin-top:20px;border-radius:16px}.records h2 span{background:#e9eff7;padding:3px 10px;border-radius:20px}.record{padding:12px 0;border-bottom:1px solid #e1e8f0;overflow-wrap:anywhere}.record p{margin:4px 0;color:#53657c}#clear{margin-top:16px}footer{text-align:center;padding:20px}@media(max-width:580px){main{margin:12px auto}.grid{grid-template-columns:1fr}form,.records,header{padding:20px}h1{font-size:26px}}
+
+/* Universal box sizing */
+* {
+    box-sizing: border-box;
+}
+
+/* Body styling */
+body {
+    margin: 0;
+    background: #eef3f9;
+    color: #172b45;
+    font: 15px/1.5 system-ui, sans-serif;
+}
+
+/* Main container */
+main {
+    max-width: 850px;
+    margin: 36px auto;
+    padding: 0 18px;
+}
+
+/* Header styling */
+header {
+    background: #173b68;
+    color: white;
+    padding: 30px;
+    border-radius: 16px 16px 0 0;
+}
+
+header span {
+    font-size: 11px;
+    letter-spacing: 2px;
+    color: #c6defa;
+}
+
+h1 {
+    font-size: 32px;
+    margin: 8px 0;
+}
+
+header p {
+    margin: 0;
+    color: #dce8f7;
+}
+
+/* Form and records sections */
+form,
+.records {
+    background: white;
+    padding: 28px;
+    box-shadow: 0 8px 28px #173b6810;
+}
+
+form {
+    border-radius: 0 0 16px 16px;
+}
+
+/* Headings */
+h2 {
+    font-size: 18px;
+    margin: 0 0 16px;
+}
+
+form h2:not(:first-child) {
+    margin-top: 26px;
+    border-top: 1px solid #e1e8f0;
+    padding-top: 22px;
+}
+
+/* Form grid layout */
+.grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 18px;
+}
+
+/* Labels */
+label {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+    font-weight: 600;
+}
+
+/* Input and select fields */
+input,
+select {
+    width: 100%;
+    padding: 11px;
+    border: 1px solid #bdcadb;
+    border-radius: 7px;
+    background: white;
+    color: #172b45;
+    font: inherit;
+    min-width: 0;
+}
+
+/* Focus effects */
+input:focus,
+select:focus,
+button:focus-visible {
+    outline: 3px solid #90baff;
+    outline-offset: 2px;
+}
+
+/* Consent checkbox */
+.consent {
+    flex-direction: row;
+    align-items: center;
+    margin-top: 24px;
+    font-weight: 400;
+}
+
+.consent input {
+    width: auto;
+}
+
+/* Note and footer */
+.note,
+footer {
+    font-size: 13px;
+    color: #53657c;
+}
+
+/* Action buttons */
+.actions {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+button {
+    background: #2059a4;
+    color: white;
+    border: 0;
+    border-radius: 7px;
+    padding: 12px 20px;
+    font: inherit;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+button:hover {
+    filter: brightness(.94);
+}
+
+.secondary {
+    background: #e9eff7;
+    color: #173b68;
+}
+
+/* Status message */
+#message {
+    margin-bottom: 0;
+    font-weight: 600;
+}
+
+.success {
+    color: #166534;
+}
+
+.error {
+    color: #b91c1c;
+}
+
+/* Registered students section */
+.records {
+    margin-top: 20px;
+    border-radius: 16px;
+}
+
+.records h2 span {
+    background: #e9eff7;
+    padding: 3px 10px;
+    border-radius: 20px;
+}
+
+.record {
+    padding: 12px 0;
+    border-bottom: 1px solid #e1e8f0;
+    overflow-wrap: anywhere;
+}
+
+.record p {
+    margin: 4px 0;
+    color: #53657c;
+}
+
+#clear {
+    margin-top: 16px;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 20px;
+}
+
+/* Responsive design */
+@media (max-width: 580px) {
+
+    main {
+        margin: 12px auto;
+    }
+
+    .grid {
+        grid-template-columns: 1fr;
+    }
+
+    form,
+    .records,
+    header {
+        padding: 20px;
+    }
+
+    h1 {
+        font-size: 26px;
+    }
+}
